@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\Hi\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: G:\Code\Lab_AI 20K\K5-L3B-Track3-Day18-TranDucTrung-2A202603938-MemorySystems4Agent
+configfile: lab\config\pytest.ini
+collecting ... collected 8 items / 5 deselected / 3 selected
+
+lab/tests/student/test_agents.py::test_confidence_threshold_changes_persistence PASSED [ 33%]
+lab/tests/student/test_agents.py::test_memory_decay_expires_preferences_but_keeps_identity PASSED [ 66%]
+lab/tests/student/test_agents.py::test_live_path_uses_provider_model_without_network PASSED [100%]
+
+======================= 3 passed, 5 deselected in 0.07s =======================

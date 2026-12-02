@@ -1,0 +1,5 @@
+Provider: custom; model: gpt-5.5
+Baseline offline: response='Mình chưa có thông tin đó.'; mode=offline; prompt_estimate=8; provider_input_tokens=None
+Baseline live: response='Mình chưa biết tên bạn và bạn đang sống ở đâu vì bạn chưa cung cấp thông tin đó trong cuộc trò chuyện này.'; mode=live; prompt_estimate=8; provider_input_tokens=44
+Advanced offline: response='Tên: Lan Anh; Nơi ở hiện tại: Huế'; mode=offline; prompt_estimate=20; provider_input_tokens=None
+Advanced live: response='Bạn tên Lan Anh và đang sống ở Huế.'; mode=live; prompt_estimate=45; provider_input_tokens=54
