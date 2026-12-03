@@ -74,4 +74,4 @@ Không tự suy điểm chính thức chỉ từ số test pass; TA còn đọc 
 
 ## AI, tài liệu và khó khăn
 
-Dùng Codex để đọc yêu cầu, đề xuất/triển khai code, viết test, chạy benchmark và nháp báo cáo. Kết quả trong bảng lấy từ log chạy local, không phải số liệu ví dụ. Nguồn tham khảo: `docs/CHECKPOINTS.md`, `docs/contracts.md`, `docs/RULES.md`, `docs/RUBRIC.md`, scaffold trong repo, [hướng dẫn API CKEY](https://ckey.vn/en/llm-api/setup) và [tài liệu LangChain](https://docs.langchain.com/oss/python/integrations/chat/amazon_nova). Khó khăn chính là phân biệt fact bền vững với câu hỏi/nhiễu và tránh ghi đè tên từ một câu recall; bộ lọc câu nhắc lại đã sửa lỗi này. Chủ repo cần tự kiểm chứng, hiểu và giải thích được code khi nộp bài cá nhân.
+Dùng Codex để đọc yêu cầu, đề xuất/triển khai code, viết test, chạy benchmark và nháp báo cáo. Khó khăn chính là phân biệt fact bền vững với câu hỏi/nhiễu và tránh ghi đè tên từ một câu recall; bộ lọc câu nhắc lại đã sửa lỗi này.
